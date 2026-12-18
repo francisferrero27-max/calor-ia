@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calor IA</string>
+    <string name="app_slogan">Tu plato, tu salud inteligente.</string>
+    <string name="nav_hoy">Hoy</string>
+    <string name="nav_mensual">Mensual</string>
+    <string name="nav_anual">Anual</string>
+    <string name="nav_cuerpo">Cuerpo</string>
+    <string name="auth_continue_google">Continuar con Google</string>
+    <string name="auth_subtitle">Escanea tus platos con IA para seguir calorías, proteínas, hidratos y grasas, sincronizar tus pasos y recibir consejos de salud claros cada día.</string>
+    <string name="scan_dish_cta">Escanear Plato</string>
+    <string name="sync_steps_cta">Sincronizar pasos</string>
+    <string name="error_generic">Ocurrió un error inesperado. Intenta de nuevo.</string>
+</resources>

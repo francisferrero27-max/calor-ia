@@ -1,0 +1,6 @@
+{
+  "name": "Calor IA",
+  "description": "Tu plato, tu salud inteligente. Contador de calorías y proteínas con escáner IA de platos, consejos diarios de salud, calendario mensual y bóveda anual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
